@@ -1,0 +1,45 @@
+{
+  "loads": {
+    "acoustic": {
+      "run_a": 1.4,
+      "peak_a": 4.1,
+      "warm_s": 35,
+      "min_s": 30,
+      "coverage": "sound"
+    },
+    "turbidity": {
+      "run_a": 1.1,
+      "peak_a": 4.7,
+      "warm_s": 5,
+      "min_s": 8,
+      "coverage": "water"
+    },
+    "sat": {
+      "run_a": 2.8,
+      "peak_a": 3.5,
+      "warm_s": 3,
+      "min_s": 16,
+      "coverage": "contact"
+    }
+  },
+  "battery": {
+    "nominal_v": 12,
+    "floor_v": 11.1,
+    "limit_a": 5.5
+  },
+  "minimum_after_sunset": {
+    "water": 1,
+    "sound": 1
+  },
+  "windows": [
+    [
+      82,
+      112
+    ],
+    [
+      174,
+      206
+    ]
+  ],
+  "sunset_s": 150
+}
