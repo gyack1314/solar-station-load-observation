@@ -4,7 +4,7 @@
 {"received": 9, "kind": "request", "source": "desk", "data": {"id": "obs-t", "load": "turbidity", "from": 23, "by": 48}}
 {"received": 10, "kind": "relay_received", "source": "acoustic", "data": {"cmd": "a-on", "boot": 6, "state": "on"}}
 {"received": 12, "kind": "relay_state", "source": "acoustic", "data": {"cmd": "a-on", "boot": 6, "state": "on", "at": 12}}
-{"received": 13, "kind": "request", "source": "desk", "data": {"id": "obs-reference", "load": "turbidity", "from": 70, "by": 81}}
+{"received": 13, "kind": "request", "source": "desk", "data": {"id": "obs-reference", "load": "turbidity", "from": 68, "by": 81}}
 {"received": 14, "kind": "load_current", "source": "acoustic", "data": {"boot": 6, "a": 4.0, "at": 13}}
 {"received": 27, "kind": "request", "source": "desk", "data": {"id": "sat-x", "load": "sat", "from": 82, "by": 112, "objects": ["m1", "m2"]}}
 {"received": 33, "kind": "power", "source": "bms", "data": {"wh": [1.1, 2.0], "max_a": 4.8, "min_v": 11.25}}
@@ -12,10 +12,10 @@
 {"received": 39, "kind": "offline", "source": "ctl", "data": {"boot": 1}}
 {"received": 57, "kind": "local_cut", "source": "ctl", "data": {"load": "acoustic", "boot": 1, "at": 45, "reason": "undervoltage"}}
 {"received": 58, "kind": "sample", "source": "acoustic", "data": {"id": "obs-a", "boot": 6, "first": 46, "last": 50}}
-{"received": 66, "kind": "power", "source": "bms", "data": {"wh": [1.3, 2.1], "max_a": 4.6, "min_v": 11.2}}
-{"received": 72, "kind": "relay_state", "source": "turbidity", "data": {"cmd": "t-on", "boot": 4, "state": "on", "at": 70}}
+{"received": 66, "kind": "power", "source": "bms", "data": {"wh": [1.3, 2.1], "max_a": 5.0, "min_v": 11.2}}
+{"received": 72, "kind": "relay_state", "source": "turbidity", "data": {"cmd": "t-on", "boot": 4, "state": "on", "at": 68}}
 {"received": 75, "kind": "load_current", "source": "turbidity", "data": {"boot": 4, "a": 1.1, "at": 75}}
-{"received": 82, "kind": "sample", "source": "turbidity", "data": {"id": "obs-reference", "boot": 4, "first": 75, "last": 81}}
+{"received": 82, "kind": "sample", "source": "turbidity", "data": {"id": "obs-reference", "boot": 4, "first": 73, "last": 81}}
 {"received": 85, "kind": "relay_state", "source": "sat", "data": {"cmd": "s-on", "boot": 2, "state": "on", "at": 85}}
 {"received": 91, "kind": "load_current", "source": "sat", "data": {"boot": 2, "a": 2.8, "at": 90}}
 {"received": 98, "kind": "delivery", "source": "sat", "data": {"object": "m1", "boot": 2, "confirmed": true}}
